@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: podmind-ai
+    runtime: python
+    buildCommand: ""
+    startCommand: python pure_app.py
+    autoDeploy: true
